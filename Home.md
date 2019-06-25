@@ -1,3 +1,7 @@
 Welcome to the wiki!
 
-too bad there's nothing here... :( 
+not so much here...
+
+what's coming up next?
+
+- coefficient calculation
