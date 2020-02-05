@@ -1,4 +1,4 @@
-*1.0 beta 17:*
+_1.0 beta 17:_
 
 Just download the source code and you're ready to go.
 
