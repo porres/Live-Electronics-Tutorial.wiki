@@ -9,4 +9,5 @@ This version depends on Pure Data 0.51-0 or later plus the ELSE library version 
 
 Version Changes include:
 
-- Minor fixes and updates to reflect changes/fixes in the ELSE library.
+- Minor fixes and updates to reflect changes/fixes in the ELSE library (inlet~ fwd).
+- Fixed numerous typos and translation errors (or bits that actually hadn't been translated yet). Revised all examples, 
