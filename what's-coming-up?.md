@@ -1,4 +1,5 @@
-**1.0 beta 29:**
+**1.0 beta 30:**
 ---------------------
 
-- fixed Vol.2/Part.06-Sampling.Delay.Granulation/26-Granulation(Basic)/4.Drunkard.pd
+- added an example on how to use 'fast-forward' message from Pd 0.51-1;
+- revised and added information to examples on 'message order' (delay exception) and 'abstractions' ('hide name and arguments' option and 'pdcontrol').
