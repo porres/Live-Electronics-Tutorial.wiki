@@ -1,5 +1,6 @@
-**1.0 beta 30:**
+**1.0 beta 32:**
 ---------------------
 
-- added an example on how to use 'fast-forward' message from Pd 0.51-1;
-- revised and added information to examples on 'message order' (delay exception), 'abstractions' ('hide name and arguments' option and 'pdcontrol') and the 'Musical Intervals' section.
+- Revised chapter 24 and other minor updates;
+- Included [oscilloscope~] into one of the examples;
+- Changed all files to include [declare -path else] instead of [declare -lib else] cause that's how we do it now.
