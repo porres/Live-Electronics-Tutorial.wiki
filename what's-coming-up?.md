@@ -1,5 +1,5 @@
-**1.0 beta 32:**
+**1.0 beta 34:**
 ---------------------
 
-- Revised chapter 24 and other minor updates;
-- Changed all files to include [declare -path else] instead of [declare -lib else] cause that's how we do it now.
+- Revised 17-Sequencer and added a new example with [text]
+- Revised chapter 33 and updated 4.example to use [text] instead. Added another variant example to use [dollsym].
