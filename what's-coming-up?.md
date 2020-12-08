@@ -1,6 +1,4 @@
-**1.0 beta 34:**
+**1.0-0 beta 36:**
 ---------------------
 
-- Revised 17-Sequencer and added a new example with [text]
-- Revised chapter 33 and updated 4.example to use [text] instead. Added another variant example to use [dollsym].
-- Updated to Pd 0.51-3 (by mentioning new functions in [expr]).
+- Revised chapter 2 with new examples with new objects from ELSE 1.0-0 Beta 36 (total number of examples in the tutorial now is 406)
